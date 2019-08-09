@@ -1,4 +1,3 @@
-# Technologies
 ### Front End
 * react
 * material-ui
