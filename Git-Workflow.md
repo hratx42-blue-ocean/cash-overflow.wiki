@@ -1,5 +1,3 @@
-# Git Workflow
-
 ### High-level overview:
 1. Pull all changes from master at the start of your coding session.
 2. Create feature branches (you can't push to master).
