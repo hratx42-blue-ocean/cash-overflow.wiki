@@ -18,12 +18,11 @@ git checkout -b your-branch-name
 # Add the files you want to commit. Try to commit every 10-15 lines of code you write.
 git add foo.html bar.js baz.yaml
 
+# Remember to include your co-author (see below)!
 git commit -m "Add commit title here"
-
 
 # Once you're satisfied with your work, push your branch to the remote.
 git push origin your-branch-name
-
 
 # Go to GitHub and initiate a Pull Request (PR) from your branch to master.
 
