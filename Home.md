@@ -1,4 +1,11 @@
 # Getting Started
+
+**Initial local setup**
+```shell
+npm run setup
+npm run dev-client
+```
+
 See [issues](https://github.com/hratx42-blue-ocean/green-ocean/issues) for open tickets needing attention.
 
 # Resources
