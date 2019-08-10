@@ -9,6 +9,8 @@
 # Make sure your branch is up to date with master! You might need to resolve merge conflicts.
 git pull
 
+# Update your local dependencies
+npm run setup
 
 # Create (or checkout) your feature/fix/bug branch
 git checkout -b your-branch-name
