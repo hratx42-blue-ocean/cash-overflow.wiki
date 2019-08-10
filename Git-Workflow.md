@@ -6,7 +6,8 @@
 
 ## Sample workflow
 ```shell
-# Make sure your branch is up to date with master! You might need to resolve merge conflicts.
+# Make sure your branch is up to date with master! You might need to resolve
+# merge conflicts.
 git pull
 
 # Update your local dependencies
@@ -15,7 +16,8 @@ npm run setup
 # Create (or checkout) your feature/fix/bug branch
 git checkout -b your-branch-name
 
-# Add the files you want to commit. Try to commit every 10-15 lines of code you write.
+# Add the files you want to commit. Try to commit every 10-15 lines of
+# code you write.
 git add foo.html bar.js baz.yaml
 
 # Remember to include your co-author (see below)!
@@ -26,7 +28,8 @@ git push origin your-branch-name
 
 # Go to GitHub and initiate a Pull Request (PR) from your branch to master.
 
-# If you no longer need this branch, you can delete it locally (and/or remotely).
+# If you no longer need this branch, you can delete it 
+# locally (and/or remotely).
 git branch -d your-branch-name
 ```
 
