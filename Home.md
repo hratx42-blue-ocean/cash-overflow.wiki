@@ -14,4 +14,5 @@ See [issues](https://github.com/hratx42-blue-ocean/green-ocean/issues) for open 
   * [High-level overview](https://github.com/hratx42-blue-ocean/green-ocean/wiki/Git-Workflow#high-level-overview)
   * [Sample workflow](https://github.com/hratx42-blue-ocean/green-ocean/wiki/Git-Workflow#sample-workflow)
   * [Co-authoring commits](https://github.com/hratx42-blue-ocean/green-ocean/wiki/Git-Workflow#co-authoring-commits)
+* [Testing](https://github.com/hratx42-blue-ocean/green-ocean/wiki/Testing)
 * [Database schema](https://github.com/hratx42-blue-ocean/green-ocean/wiki/Database-Schema)
