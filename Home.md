@@ -4,6 +4,7 @@
 ```shell
 npm run setup
 npm run dev-client
+npm run dev-server
 ```
 
 See [issues](https://github.com/hratx42-blue-ocean/green-ocean/issues) for open tickets needing attention.
